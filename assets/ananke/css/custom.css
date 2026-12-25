@@ -1,0 +1,15 @@
+header h1 {
+  color: #ffffff !important;
+}
+
+.gif-box {
+  text-align: center;
+  margin: 1.5rem auto;
+}
+
+.gif-box img {
+  max-width: 100%;
+  width: 360px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
